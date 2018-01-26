@@ -1,1 +1,33 @@
-Welcome to the gamee-js-construct3 wiki!
+# GAMEE Connector addon for Construct 3
+
+Addon wraps gamee-js framework v2.0.4 and offers some of framework functions in Construct 3 editor. 
+
+[Video tutorial](...)
+
+[Template used in tutorial](https://github.com/gameeapp/gamee-js-construct3/raw/master/doc/vertical%20space%20shooter%20template.c3p)
+
+[Final result from tutorial](https://github.com/gameeapp/gamee-js-construct3/raw/master/doc/Vertical%20space%20shooter%20connected.c3p)
+
+## Connector functions and startup
+
+Addon is using Construct [ACE](https://www.construct.net/cz/make-games/manuals/addon-sdk/guide/defining-aces) (Actions, Conditions, Expressions). Once addon is in your project, it automaticaly tries to do handshake with GAMEE platform. If you are running it outside of GAMEE platform, it does nothing. 
+
+There is a list of all ACEs. For more information how to use plugin or how to make game for GAMEE please visit [gamee-js wiki](https://github.com/gameeapp/gamee-js/wiki). 
+
+|Condition|Mandatory|Description|
+|---------|---------|-----------|
+|Start|Yes|When on start occurs it means player hit the start button or wish to restart game. You should start fresh game and previously running game must have no impact (Save state is exception).|
+|Pause & Resume|Yes|When on pause or on resume event occurs player hits the pause button and you are supposed to pause or resume the game.|
+|Mute & Unmute|Yes|When on mute or on unmute event occurs player selected this from GAMEE options and you are supposed to mute or resume sound in the game.|
+|Receive saved data| |When this condition occurs it just notifies expression `Save state` contains data.|
+
+|Action|Mandatory|Description|
+|------|---------|-----------|
+|Update score|Yes|Call this action anytime during gameplay only after `Start` condition occured and you didn't call `Game over` action yet. Passed value will increase the score visualy to player.|
+|Game over|Yes|Calling this will immediately result in overlay with replay button. Should use after game is over|
+|Save state| |Use this anytime during gameplay to save some data as string. Last saved data will be available as `Save state` expression when player leaves platform and get back. If you need more complicated structure, use `JSON.stringify` or RegExp|
+
+|Expression|Mandatory|Description|
+|----------|---------|-----------|
+|Save state| |Contains data previously saved. Data are available after on `Receive saved data` condition occurs.|
+
