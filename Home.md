@@ -2,7 +2,7 @@
 
 Addon wraps gamee-js framework v2.0.4 and offers some of framework functions in Construct 3 editor. 
 
-[Video tutorial](...)
+[Video tutorial](https://youtu.be/_VauL2CpE70)
 
 [Template used in tutorial](https://github.com/gameeapp/gamee-js-construct3/raw/master/doc/vertical%20space%20shooter%20template.c3p)
 
