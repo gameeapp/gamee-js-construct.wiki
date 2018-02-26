@@ -1,6 +1,6 @@
 # GAMEE Connector addon for Construct 3
 
-Addon wraps gamee-js framework v2.0.4 and offers some of framework functions in Construct 3 editor. 
+Addon wraps gamee-js framework v2.0.6 and offers some of framework functions in Construct 3 editor. 
 
 [Video tutorial](https://youtu.be/_VauL2CpE70)
 
@@ -10,7 +10,7 @@ Addon wraps gamee-js framework v2.0.4 and offers some of framework functions in 
 
 ## Connector functions and startup
 
-Addon is using Construct [ACE](https://www.construct.net/cz/make-games/manuals/addon-sdk/guide/defining-aces) (Actions, Conditions, Expressions). Once addon is in your project, it automaticaly tries to do handshake with GAMEE platform. If you are running it outside of GAMEE platform, it does nothing. 
+Addon is using Construct [ACE](https://www.construct.net/cz/make-games/manuals/addon-sdk/guide/defining-aces) (Actions, Conditions, Expressions). Once addon is in your project, you need to put exactly one instance into inital layout. This layout must not be reinitalized. Then you can use ACE from any event sheet (multiple layouts are possible, but keep that one instance and never destroy it).  
 
 There is a list of all ACEs. For more information how to use plugin or how to make game for GAMEE please visit [gamee-js wiki](https://github.com/gameeapp/gamee-js/wiki). 
 
