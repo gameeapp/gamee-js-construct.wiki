@@ -8,6 +8,10 @@ Addon wraps gamee-js framework v2.0.6 and offers some of framework functions in 
 
 [Final result from tutorial](https://github.com/gameeapp/gamee-js-construct3/raw/master/doc/Vertical%20space%20shooter%20connected.c3p)
 
+**PATH**
+* In video tutorial we didn't put instance of plugin into layout (old version). 
+* Final result from tutorial was updated so it contains latest version of the plugin and includes some other updates (sound usage). 
+
 ## Connector functions and startup
 
 Addon is using Construct [ACE](https://www.construct.net/cz/make-games/manuals/addon-sdk/guide/defining-aces) (Actions, Conditions, Expressions). Once addon is in your project, you need to put exactly one instance into inital layout. This layout must not be reinitalized. Then you can use ACE from any event sheet (multiple layouts are possible, but keep that one instance and never destroy it).  
