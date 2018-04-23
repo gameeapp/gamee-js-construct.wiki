@@ -6,7 +6,7 @@ Is a GAMEE method that returns names, highscores and avatars up to five friends 
 
 Here is a simple manual image that shows how to integrate this function to your project. Screenshot is from C2 this time, but implementation is exactly the same in C3. There is also entire C3 project included. 
 
-[Request social.c3p](https://github.com/gameeapp/gamee-js-construct3/blob/9ecdff073d12307e556ef9bb6cef712cac503355/doc/Request%20social.c3p)
+[Request social.c3p](https://github.com/gameeapp/gamee-js-construct3/raw/9ecdff073d12307e556ef9bb6cef712cac503355/doc/Request%20social.c3p)
 
 [Click here for better resolution](https://raw.githubusercontent.com/gameeapp/gamee-js-construct3/9ecdff073d12307e556ef9bb6cef712cac503355/doc/manual-social-data.jpg)
 
