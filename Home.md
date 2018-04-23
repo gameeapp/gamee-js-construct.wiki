@@ -8,7 +8,14 @@ Addon wraps gamee-js framework v2.0.6 and offers some of framework functions in 
 
 [Final result from tutorial](https://github.com/gameeapp/gamee-js-construct3/raw/master/doc/Vertical%20space%20shooter%20connected.c3p)
 
-**PATH**
+## Updates
+
+### 2.1
+
+* [Read more about Request social method](https://github.com/gameeapp/gamee-js-construct3/wiki/Update-in-2.1,-Request-Social)
+
+### 2.0 
+
 * In video tutorial we didn't put instance of plugin into layout (old version). 
 * Final result from tutorial was updated so it contains latest version of the plugin and includes some other updates (sound usage). 
 
